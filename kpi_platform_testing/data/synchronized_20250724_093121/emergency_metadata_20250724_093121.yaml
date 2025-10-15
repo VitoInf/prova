@@ -1,0 +1,16 @@
+counter_records_saved: 463
+emergency_save: true
+pick_counter: 2
+pick_fail_counter: 2
+pick_parameters:
+  aio_01_target: 3.0
+  aio_01_tolerance: 0.2
+  force_threshold: 5.0
+  z_high_threshold: 410.0
+  z_low_threshold: 400.0
+  z_tolerance: 5.0
+reason: User interruption or program termination
+robot_records_saved: 464
+success_rate_percent: 50.0
+timestamp: '20250724_093148'
+total_attempts: 4

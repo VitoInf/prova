@@ -1,0 +1,23 @@
+# Robot Configuration
+robot:
+  ip_address: "10.0.1.203"
+  auth_port: 5001
+  tcp_port: 38152
+  ssl_cert: "/home/vito/Desktop/kpi_platform_testing/file/robot_file/lio-p-rob-com.pem"
+auth:
+  username: "fabio"
+  password: "Covid192020!fp"
+
+# Connection settings
+connection:
+  timeout: 5.0
+  retries: 3
+  
+# Sampling configuration
+sampling:
+  collection_duration: 2727  # Duration in seconds to collect data
+  fixed_delay: 0.001             # Fixed delay between requests in seconds
+  
+# Data output configuration
+data:
+  output_directory: "/home/vito/Desktop/kpi_platform_testing/file/csv_saved"     # Directory to save collected data

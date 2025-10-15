@@ -1,0 +1,28 @@
+# Digilent Data Acquisition Settings
+
+# Hardware Settings
+hardware:
+  shunt_resistance: 500000.0  # 1e6/2 ohms
+  rms_input: 2.12132          # 3/sqrt(2)
+
+input_wavegen: 
+  active: False
+  channel: -1 # channel 1 
+  frequency: 1e03 # 1000hz
+  amplitude: 3 # V
+  offset: 0 
+
+# Acquisition Parameters
+acquisition:
+  samples_per_second: 10
+  recording_time_seconds: 2727
+  
+  buffer_size: 1
+  channel_active: 2          # 1 ch1 || 2 ch1ch2 enable
+  sampling_frequency: 20.0 # 10e3 Hz
+  offset_force: 0
+
+# Paths
+paths:
+  output_directory: "/home/vito/Desktop/kpi_platform_testing/file/csv_saved"
+  csv_directory: "/home/vito/Desktop/kpi_platform_testing/file/csv_saved"
